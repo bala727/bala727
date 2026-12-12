@@ -69,7 +69,7 @@ EXTRACT_PATH=ext_${OUTPUT_FILE_NAME}
 if [ "$PROCESS" = "compress_images" ]; then
 
     du -h ${IMAGE_DIR} >> ${LOGFILE}
-    pushd ${IMAGE_DIR}
+    pushd "${IMAGE_DIR}" || exit 1
     if [ "$COMPRESS_OPTIONS" == "1pass"  ]
     then 
 
@@ -191,7 +191,7 @@ if [ "$PROCESS" = "compress_images" ]; then
         exit
     fi
     echo "============================================================================" | tee -a ${LOGFILE}
-    popd
+    popd || exit 1
 
 fi
 
@@ -201,8 +201,8 @@ if [ "$PROCESS" == "extract_frames" ]; then
         rm -rf ${EXTRACT_PATH}
     fi
     mkdir ${EXTRACT_PATH}
-    pushd ${EXTRACT_PATH}
+    pushd "${EXTRACT_PATH}" || exit 1
     ffmpeg -i ${MOVIE_FILE} output_%03d.jpeg
-    popd
+    popd || exit 1
 
 fi

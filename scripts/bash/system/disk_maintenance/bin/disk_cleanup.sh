@@ -50,8 +50,8 @@ RUN_JIDOKA_DISK_CLEANUP=false
 
 # Script is located in ${DEPLOY_DIR}/bin
 SCRIPT_DIR=`dirname "$0"`
-cd $SCRIPT_DIR
-cd ..
+cd "$SCRIPT_DIR" || exit 1
+cd .. || exit 1
 DEPLOY_DIR=`pwd`
 
 if [ "$DISK_CHECK" == "true" ]
@@ -166,7 +166,7 @@ else
                     echo "Folder $FOLDER does not exist. Skipping." | ts | tee -a $LOG_FILE
                     continue
                 fi
-                cd $FOLDER
+                cd "$FOLDER" || continue
                 echo "Deleting folders in folder $FOLDER" | ts | tee -a $LOG_FILE
 
                 # Find folders with depth FOLDER_DELETE_AT_DEPTH
@@ -243,7 +243,7 @@ else
                     continue
                 fi
                 echo "Deleting files in folder $FOLDER" | ts | tee -a $LOG_FILE
-                cd $FOLDER
+                cd "$FOLDER" || continue
                 
                 if [ "$DRY_RUN" == "true" ]
                 then

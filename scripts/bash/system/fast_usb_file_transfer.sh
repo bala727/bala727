@@ -424,11 +424,12 @@ transfer_images() {
         cp "$marker_log_file" "$temp_dir_file"
     fi
 
-    selected_items=$(cat "$temp_dir_file")
+    mapfile -t selected_items < "$temp_dir_file"
     rm -f "$temp_dir_file"
 
     # Get common parent for progress display
-    local common_parent=$(find_common_parent $selected_items)
+    local common_parent
+    common_parent=$(find_common_parent "${selected_items[@]}")
     [ -z "$common_parent" ] && common_parent="Various Locations"
 
     local progress_file

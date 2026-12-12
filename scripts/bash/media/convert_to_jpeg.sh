@@ -24,17 +24,17 @@ echo "Currently in $CURR_DIR"
 
 mkdir -p jpeg
 
-for IMG_TO_CONVERT in `ls *.${IMAGE_TYPE}`
-do 
-    
+for IMG_TO_CONVERT in *."${IMAGE_TYPE}"
+do
+    [ -e "$IMG_TO_CONVERT" ] || continue  # no matching files
+
     filename=$(basename -- "$IMG_TO_CONVERT")
-    extension="${filename##*.}"
     filename="${filename%.*}"
 
     IMG_CONVERTED=${filename}.jpeg
-    echo "Converting $IMG_TO_CONVERT to $IMG_CONVERTED" 
-    
-    convert ${IMG_TO_CONVERT} ${IMG_CONVERTED}
-    mv ${IMG_CONVERTED} jpeg/
+    echo "Converting $IMG_TO_CONVERT to $IMG_CONVERTED"
+
+    convert "${IMG_TO_CONVERT}" "${IMG_CONVERTED}"
+    mv "${IMG_CONVERTED}" jpeg/
 
 done 
