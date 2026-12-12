@@ -92,6 +92,7 @@
 |---|---|
 | [**linux-setup**](https://github.com/bala727/linux-setup) | One-command dev setup for Ubuntu/Debian: Docker, Kubernetes, Node, Python, gcloud, VS Code |
 | [**disk-janitor**](https://github.com/bala727/disk-janitor) | Keep disks from filling up: rule-based cleanup of old logs, recordings and data, oldest first |
+| [**netwatch**](https://github.com/bala727/netwatch) | LAN monitor with a live web dashboard: host latency & uptime, device discovery, IP-conflict alerts |
 
 </div>
 
