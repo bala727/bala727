@@ -84,6 +84,16 @@
 
 </div>
 
+<h2 align="center">🚀 Projects</h2>
+
+<div align="center">
+
+| Project | Description |
+|---|---|
+| [**linux-setup**](https://github.com/bala727/linux-setup) | One-command dev setup for Ubuntu/Debian: Docker, Kubernetes, Node, Python, gcloud, VS Code |
+
+</div>
+
 <h2 align="center"><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> Github Stats </h2>
 
 <p align="center">
