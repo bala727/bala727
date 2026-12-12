@@ -73,6 +73,17 @@
 
 </div>
 
+<h2 align="center">📂 What's in this repo</h2>
+
+<div align="center">
+
+| Folder | Contents |
+|---|---|
+| [`scripts/`](scripts) | Bash scripts for media conversion, networking, Docker, disk/USB and everyday utilities ([index](scripts/README.md)) |
+| [`docs/install/`](docs/install) | Step-by-step installation guides (e.g. [scrcpy](docs/install/scrcpy.md)) |
+
+</div>
+
 <h2 align="center"><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> Github Stats </h2>
 
 <p align="center">

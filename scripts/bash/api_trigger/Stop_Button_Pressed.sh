@@ -1,4 +1,4 @@
- #!/bin/bash
+#!/bin/bash
 google-chrome "http://localhost:3001/api/mode?mode='productionmode'&stop=true&prev="stop"" &
 n=$((RANDOM%90+30))
 echo $n

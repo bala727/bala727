@@ -1,4 +1,4 @@
- #!/bin/bash 
+#!/bin/bash
 # Script to check ipconflict
 # Grep the word "Dup" and enable a pop up to show that there is ip conflict
 
