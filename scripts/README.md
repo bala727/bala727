@@ -49,7 +49,7 @@ top of the file. **Open the script and edit those first.**
 | [`check_disk_usage.sh`](bash/system/check_disk_usage.sh) | Shows what uses disk space, optionally installing and running [gdu](https://github.com/dundee/gdu). | `curl` (for install) |
 | [`fast_usb_file_transfer.sh`](bash/system/fast_usb_file_transfer.sh) | GUI tool to copy files to a USB drive quickly with `rsync`, with progress, resume support and a filesystem check. | `zenity`, `rsync`, `udisks2`, `dosfstools`, `xclip` |
 | [`usb_port_bind_unbind.sh`](bash/system/usb_port_bind_unbind.sh) | Power-cycles a USB port (unbind + bind) to reset a stuck device. Run as root. | root |
-| [`disk_maintenance/`](bash/system/disk_maintenance) | Scheduled disk cleanup: deletes old files/folders by age when free space is low, driven by a JSON config and installed as a cron job. See its [install instructions](bash/system/disk_maintenance/install_instructions.md). | `jq`, `sysstat`, `cron` |
+| [`disk_maintenance/`](bash/system/disk_maintenance) | Scheduled disk cleanup: deletes old files/folders by age when free space is low, driven by a JSON config and installed as a cron job. See its [install instructions](bash/system/disk_maintenance/install_instructions.md). **Superseded by [disk-janitor](https://github.com/bala727/disk-janitor)**, a general-purpose rewrite with no hardcoded paths. | `jq`, `sysstat`, `cron` |
 
 ### 🧰 Utilities — [`bash/utils`](bash/utils)
 
